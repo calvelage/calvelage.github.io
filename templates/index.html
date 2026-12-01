@@ -41,17 +41,33 @@
       <h2 class="section__title">About</h2>
       {% for para in profile.bio %}<p>{{ para | safe_html }}</p>{% endfor %}
     </div>
-    {% if profile.recent %}
-    <aside class="about__aside" aria-labelledby="recent-h">
-      <h3 class="label" id="recent-h">Recent</h3>
+    {% if profile.recent or profile.upcoming %}
+    {% macro news(items) %}
       <ul class="recent">
-        {% for r in profile.recent %}
+        {% for r in items %}
         <li>
-          <span class="recent__date mono">{{ r.date }}</span>
+          <span class="recent__date mono">{{ r.date }}{% if r.kind %}<span class="recent__kind"> · {{ r.kind }}</span>{% endif %}</span>
           <span class="recent__text">{% if r.url %}<a href="{{ r.url }}">{{ r.text | safe_html }}</a>{% else %}{{ r.text | safe_html }}{% endif %}</span>
         </li>
         {% endfor %}
       </ul>
+    {% endmacro %}
+    <aside class="about__aside" aria-labelledby="recent-h">
+      <h3 class="recent__title" id="recent-h">Recent and upcoming</h3>
+      <div class="news-cols">
+        {% if profile.upcoming %}
+        <div>
+          <h4 class="label recent__group">Upcoming{% if profile.upcoming_title %} · {{ profile.upcoming_title }}{% endif %}</h4>
+          {{ news(profile.upcoming) }}
+        </div>
+        {% endif %}
+        {% if profile.recent %}
+        <div>
+          <h4 class="label recent__group">Recent</h4>
+          {{ news(profile.recent) }}
+        </div>
+        {% endif %}
+      </div>
     </aside>
     {% endif %}
   </div>

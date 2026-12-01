@@ -8,7 +8,7 @@ to GitHub Pages on every push to `main`.
 
 | What | File |
 |---|---|
-| Name, role, bio, links, "Recent" list, headshot | `_data/profile.yml` |
+| Name, role, bio, links, "Recent and upcoming" list, headshot | `_data/profile.yml` |
 | Research themes (each is a panel on the home page) and project cards | `_data/research.yml` |
 | Software cards | `_data/software.yml` |
 | Publications | `_data/publications.yml` |

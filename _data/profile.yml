@@ -22,13 +22,32 @@ links:
     url: https://orcid.org/0009-0005-9807-4255
   - label: GitHub
     url: https://github.com/calvelage
-# Shown beside the bio, newest first. `url` is optional.
+# "Recent and upcoming", beside the bio. `upcoming` is in date order; `recent` is newest first.
+# `kind` and `url` are optional. Move upcoming items into `recent` once they have happened.
+upcoming_title: AGU26 · San Francisco
+upcoming:
+  - date: Mon 7 Dec
+    kind: Poster · S13E-4035
+    text: The growth and impact of <em>Seismica</em> as a diamond open-access journal, with the editorial board
+  - date: Tue 8 Dec
+    kind: Talk · T23B-03
+    text: What drove metamorphic core complexes in the American Southwest, led by Ilana Bromberg
+  - date: Wed 9 Dec
+    kind: Poster · NH31I-2392
+    text: Constraining the dynamics of the Rasuwa–Trishuli rock–ice avalanche with seismic records and flow-model synthetics
+  - date: Wed 9 Dec
+    kind: Talk · NH34C-01
+    text: Coordinating rapid science and communication for the 2026 Nepal floods, led by Ellen Knappe
+  - date: Thu 10 Dec
+    kind: Sessions · IN41A, IN43A
+    text: "Co-convening the oral and poster sessions on standards, quality, stewardship, and solidarity: building flourishing science commons"
+  - date: Fri 11 Dec
+    kind: Poster · S51C-2934
+    text: The June 2026 Socorro earthquake swarm
 recent:
-  - date: Dec 2026
-    text: Co-convening AGU26 session IN038 on standards and practices for field work in hydrology, seismology, and near-surface geophysics
-  - date: Dec 2026
-    text: AGU26 posters on the Rasuwa–Trishuli avalanche and the Socorro swarm, plus co-authored abstracts on <em>Seismica</em> and Basin and Range core complexes
-    url: index.html#publications
+  - date: Nov 2026
+    text: Preprint on synthetic seismograms from r.avaflow landslide simulations, with Martin Mergili
+    url: https://doi.org/10.31223/X5Q52D
   - date: Nov 2026
     text: Preprint on the October 2026 Budhi Gandaki rock avalanche, with its data and code on Zenodo
     url: https://doi.org/10.31223/X5C53P

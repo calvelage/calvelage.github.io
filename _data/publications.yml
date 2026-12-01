@@ -80,6 +80,14 @@ items:
   # ---------------------------------------------------------------- preprints / in review
   - type: preprint
     year: 2026
+    title: Synthetic seismograms from r.avaflow landslide simulations
+    authors: Calvelage, C. M., & Mergili, M.
+    venue: EarthArXiv preprint
+    doi: 10.31223/X5Q52D
+    themes: [landslides]
+
+  - type: preprint
+    year: 2026
     title: >-
       Seismic evidence for a two-stage origin of the October 2026 Budhi Gandaki landslide in the
       Nepal Himalaya
@@ -154,33 +162,20 @@ items:
   - type: abstract
     year: 2026
     title: >-
-      Standards and Practices in Hydrology, Seismology, and Near-Surface Geophysics Field Operations:
-      Lessons Learned, Existing Standards, and Community Priorities
-    authors: Dawson, C., Calvelage, C. M., Read, J. S., Marchetto, P., & Sayyadi, S.
-    venue: AGU Annual Meeting 2026, session IN038
-    note: Session, co-convener
+      Standards, Quality, Stewardship, and Solidarity: Building Flourishing Science Commons
+    authors: McGranaghan, R. M., Calvelage, C. M., Newman, D. J., Gentemann, C. L., & Wing, K.
+    venue: AGU Annual Meeting 2026, sessions IN41A (oral) and IN43A (poster)
+    note: Sessions, co-convener, 10 Dec
 
   - type: abstract
     year: 2026
     title: >-
-      Constraining the Dynamics of the 2026 Rasuwa–Trishuli Rock–Ice Avalanche with Seismic Records
-      and Flow Model Synthetics
+      Breaking Barriers: The Growth, Evolution, and Impact of Seismica as a Diamond Open Access Leader
     authors: >-
-      Calvelage, C. M., Fan, X., Jansen, J. D., Immerzeel, W. W., Liu, J., Wang, X., Pu, F., Bhuyan, K.,
-      Davies, B. J., et al. (33 authors)
-    venue: AGU Annual Meeting 2026
-    note: Poster
-    themes: [landslides]
-
-  - type: abstract
-    year: 2026
-    title: >-
-      The June 2026 Socorro swarm: A reactivation of rift-parallel normal faults above the Socorro
-      Magma Body
-    authors: Calvelage, C. M., Aerts, J., Bilek, S. L., & Basu, U.
-    venue: AGU Annual Meeting 2026
-    note: Poster, 11 Dec
-    themes: [newmexico]
+      Teplitzky, S., Mark, H. F., Rowe, C. D., Funning, G., Rychert, C., Calvelage, C. M., & Shams, R.
+      (Seismica Editorial Board)
+    venue: AGU Annual Meeting 2026, S13E-4035
+    note: Poster, 7 Dec
 
   - type: abstract
     year: 2026
@@ -195,12 +190,34 @@ items:
   - type: abstract
     year: 2026
     title: >-
-      Breaking Barriers: The Growth, Evolution, and Impact of Seismica as a Diamond Open Access Leader
+      Constraining the Dynamics of the 2026 Rasuwa–Trishuli Rock–Ice Avalanche with Seismic Records
+      and Flow Model Synthetics
     authors: >-
-      Teplitzky, S., Mark, H. F., Rowe, C. D., Funning, G., Rychert, C., Calvelage, C. M., & Shams, R.
-      (Seismica Editorial Board)
-    venue: AGU Annual Meeting 2026
-    note: Poster, 7 Dec
+      Calvelage, C. M., Fan, X., Jansen, J. D., Immerzeel, W. W., Deng, Y., Liu, J., Wang, X.,
+      Wijngaard, R. R., et al. (33 authors)
+    venue: AGU Annual Meeting 2026, NH31I-2392
+    note: Poster, 9 Dec
+    themes: [landslides]
+
+  - type: abstract
+    year: 2026
+    title: Coordinating Rapid Science and Communication for the 2026 Nepal Floods
+    authors: >-
+      Knappe, E., Clark, M. K., Chen, C.-M., Lemaire, A., Calvelage, C. M., Gallen, S. F., Khanal, S.,
+      Loos, S., Bookhagen, B., Chamlagain, D., & West, A. J.
+    venue: AGU Annual Meeting 2026, NH34C-01
+    note: Talk, 9 Dec
+    themes: [landslides]
+
+  - type: abstract
+    year: 2026
+    title: >-
+      The June 2026 Socorro swarm: A reactivation of rift-parallel normal faults above the Socorro
+      Magma Body
+    authors: Calvelage, C. M., Aerts, J., Bilek, S. L., & Basu, U.
+    venue: AGU Annual Meeting 2026, S51C-2934
+    note: Poster, 11 Dec
+    themes: [newmexico]
 
   - type: abstract
     year: 2025

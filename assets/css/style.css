@@ -223,10 +223,14 @@ p { margin: 0 0 1em; }
 .note { color: var(--muted); font-size: 0.95rem; max-width: 52em; margin-top: 2rem; }
 
 /* about */
-.about { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 80px); }
-.about__text p { max-width: 40em; }
-.about__aside { border-left: 3px solid var(--green); padding-left: 24px; align-self: start; margin-top: 4.4rem; }
-.recent { list-style: none; padding: 0; margin: 14px 0 0; }
+.about__text p { max-width: 46em; }
+/* "Recent and upcoming": a band under the bio, upcoming and recent side by side */
+.about__aside { border-left: 3px solid var(--green); padding-left: 24px; margin-top: clamp(28px, 4vw, 44px); }
+.news-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 clamp(28px, 5vw, 56px); }
+.recent__title { font-size: 1.15rem; margin: 0; }
+.recent__group { margin: 18px 0 0; }
+.recent__kind { color: var(--muted); }
+.recent { list-style: none; padding: 0; margin: 4px 0 0; }
 .recent li { padding: 10px 0; border-bottom: 1px dashed var(--line); font-size: 0.95rem; line-height: 1.5; }
 .recent li:last-child { border-bottom: 0; }
 .recent__date { display: block; font-size: 0.74rem; color: var(--green-ink); letter-spacing: 0.04em; margin-bottom: 2px; }
@@ -443,8 +447,7 @@ p { margin: 0 0 1em; }
 
 /* ---------------------------------------------------------------- responsive */
 @media (max-width: 860px) {
-  .about { grid-template-columns: minmax(0, 1fr); }
-  .about__aside { margin-top: 0; }
+  .news-cols { grid-template-columns: minmax(0, 1fr); }
   .sw { grid-template-columns: minmax(0, 1fr); }
   .sw__fig { border-right: 0; border-bottom: 1px solid var(--line); }
 }

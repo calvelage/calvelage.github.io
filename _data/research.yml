@@ -138,7 +138,8 @@ themes:
 
       - id: ravaflow
         title: Synthetic seismograms from landslide simulations
-        status: in-prep
+        status: posted
+        venue: EarthArXiv, 2026
         summary: >-
           With Martin Mergili, we extended the open-source r.avaflow model to turn a simulated
           landslide into synthetic seismograms at stations worldwide. Comparing them with real
@@ -147,6 +148,9 @@ themes:
         credit: "Failed-mass outline: StoryMap by the Center for Land Surface Hazards (CLaSH)."
         image: assets/img/research/ravaflow-event.jpg
         image_alt: Simulated flow of the Rasuwa–Trishuli avalanche over shaded relief, colored by arrival time
+        links:
+          - label: Read the preprint
+            url: https://doi.org/10.31223/X5Q52D
 
       - id: budhi
         title: The 2026 Budhi Gandaki rock avalanche and flood
